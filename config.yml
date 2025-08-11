@@ -1,6 +1,6 @@
 baseURL: "https://dulik.net"
 title: Lukáš Dulík
-paginate: 5
+pagination.pagerSize: 5
 theme: PaperMod
 
 enableRobotsTXT: true
@@ -50,7 +50,7 @@ params:
     profileMode:
         enabled: true # needs to be explicitly set
         title: Lukáš Dulík
-        subtitle: "wannabe programmer from Czechia"
+        subtitle: "student"
         imageUrl: "profile-pic4.JPG"
         imageWidth: 120
         imageHeight: 120

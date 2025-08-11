@@ -1,5 +1,5 @@
 ---
-title: "\"this week i'll make a site that'll go viral on czech internet\""
+title: "coding Proburese.cz"
 date: 2021-03-29T18:00:03+02:00
 # weight: 1
 author: "Me"

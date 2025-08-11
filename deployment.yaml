@@ -4,6 +4,9 @@ metadata:
   name: dulik-blog
   labels:
     app: dulik-blog
+  annotations:
+    keel.sh/policy: all
+    keel.sh/trigger: poll
 spec:
   replicas: 1
   selector:
@@ -19,5 +22,6 @@ spec:
         image: lukasdulik/apps:blog
         ports:
         - containerPort: 80
+        imagePullPolicy: Always
       imagePullSecrets:
       - name: regcred

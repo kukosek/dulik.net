@@ -6,7 +6,7 @@ author: "Me"
 tags: ["thoughts"]
 showToc: false
 TocOpen: false
-draft: false
+draft: true
 hidemeta: false
 comments: true
 description: "Yes"

@@ -5,7 +5,7 @@ author: "Me"
 tags: ["some-deep-shit"]
 showToc: false
 TocOpen: false
-draft: false
+draft: true
 hidemeta: false
 comments: false
 description: "another experience that didn't turn out very well"

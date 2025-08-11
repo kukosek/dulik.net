@@ -19,7 +19,11 @@ searchHidden: true
 
 ## Introducing variables
 
+Constants,
+
 This section is work in progress
+
+Direction vector, speed vector, current turn...
 
 ## Rotating the direction vector
 
